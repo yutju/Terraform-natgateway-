@@ -1,0 +1,34 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.tfvars
+
+# Lambda ZIP 파일 (자동 생성됨)
+lambda/*.zip
+
+# Ansible 인벤토리 (자동 생성됨)
+ansible/inventory/*.ini
+
+# SSH 키
+*.pem
+*.ppk
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 로그
+*.log
+
+# 백업
+*.backup
+*.bak
