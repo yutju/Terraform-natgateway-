@@ -6,7 +6,7 @@ Terraform으로 AWS에 K3s 클러스터를 배포하고, Lambda로 EC2 자동 �
 
 ```
 terraform/
-├── lambda/                      # Lambda 함수 코드
+├── lambda/                      # Lambda 함수 코드      (람다 디렉토리도 안만듦)
 │   ├── ec2_start.py            # EC2 시작 스크립트
 │   ├── ec2_stop.py             # EC2 중지 스크립트
 │   ├── ec2_start.zip           # (자동 생성)
@@ -16,7 +16,7 @@ terraform/
 │   └── inventory/
 │       └── aws.ini             # Ansible 인벤토리 (자동 생성)
 │
-├── scripts/                    # 헬퍼 스크립트
+├── scripts/                    # 헬퍼 스크립트   테스트할때 불편해서 스크립트는 디렉토리따로 안만듬 (아직반영안됨) 
 │   ├── deploy-all.sh          # 전체 배포
 │   ├── enable-nat.sh          # NAT Gateway 활성화
 │   └── disable-nat.sh         # NAT Gateway 비활성화
